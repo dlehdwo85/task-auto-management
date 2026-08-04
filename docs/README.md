@@ -8,9 +8,15 @@
 
 ## 0. 이 문서 묶음의 목적
 
-이 저장소의 `docs/`는 **구현을 시작하기 전** 검토·승인을 받기 위한 기획·설계 산출물입니다.
-윤비서를 **그대로 복제하지 않고**, 장점은 계승하고 단점은 개선하며, AI 자동화를 강화하고
-B2B로 확장 가능한 구조로 재설계하는 것을 목표로 합니다.
+이 저장소의 `docs/`는 **구현을 시작하기 전** 검토·승인을 받기 위한 기획·분석 준비 산출물입니다.
+윤비서의 공개된 **기능 흐름·업무 자동화 개념만 참고**하고(디자인·문구·화면배치·소스 복제 금지),
+**기존 DAGYM ERP를 확장**하여 부족한 **업무 자동화·AI 기능을 보완**하는 것이 목표입니다.
+
+> 🔧 **프로젝트 방향 (정정됨)**: 이 작업은 빈 저장소에 **신규 시스템을 만드는 것이 아닙니다.**
+> 이미 개발 중인 **DAGYM ERP**(Next.js 14 · TypeScript · Supabase · Tailwind · Vercel · 멀티테넌트,
+> 본사/직원 대시보드 · CRM/영업 · 업무/일정 · 지점/직원 · 근태/연차 · 전자계약/서명 · 이메일 · 매출 KPI ·
+> 체크리스트 · 시설/커뮤니티 운영 보유)를 **확장**합니다. 아래 `02~09` 설계 문서는 신규 구축을 가정해 작성되어
+> **잠정(provisional)** 상태이며, ERP 인벤토리 확인 후 "확장 설계"로 재작성됩니다. 근거 상태: [research/evidence-status.md](./research/evidence-status.md).
 
 > 🚫 **[중요] 현재 이 문서 묶음은 승인된 기획이 아니며, 윤비서 분석은 실측 대기 상태입니다.**
 > 사용자가 확인해 준 실제 사이트(`www.yunaisolution.com`, `yunbiseo-demo.vercel.app`)에 대한 라이브 조사는
@@ -34,6 +40,16 @@ B2B로 확장 가능한 구조로 재설계하는 것을 목표로 합니다.
 | 07 | [AI · 자동화 · 알림 구조](./07-ai-automation-notifications.md) | ⑧ AI 구조, ⑨ 자동화 구조, ⑩ 알림 구조 |
 | 08 | [프로젝트 폴더 구조](./08-project-structure.md) | ⑫ 폴더 구조 |
 | 09 | [개발 우선순위 · MVP · 로드맵](./09-roadmap-mvp-priority.md) | ⑬ 우선순위, ⑭ MVP, ⑮ 로드맵 |
+
+### 리서치 · 자료수집 문서 (실측 준비)
+| 문서 | 용도 |
+|------|------|
+| [research/evidence-status.md](./research/evidence-status.md) | 근거 4등급(실측/제공/공개문구/추정) 기준·현 상태 |
+| [research/00-live-investigation-status.md](./research/00-live-investigation-status.md) | 윤비서 라이브 조사 차단 기록·증빙 |
+| [research/yunbiseo-evidence-template.md](./research/yunbiseo-evidence-template.md) | 윤비서 화면 자료 수집 템플릿(대표님 입력용) |
+| [research/yunbiseo/](./research/yunbiseo/) | 기능별 캡처 폴더 + 이미지 분석(1이미지=1md) |
+| [research/dagym-erp-feature-inventory-template.md](./research/dagym-erp-feature-inventory-template.md) | 기존 ERP 기능 인벤토리 양식 |
+| [research/yunbiseo-vs-dagym-template.md](./research/yunbiseo-vs-dagym-template.md) | 윤비서↔DAGYM 비교표 뼈대 |
 
 ---
 
